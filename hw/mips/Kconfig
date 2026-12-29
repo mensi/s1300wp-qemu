@@ -13,6 +13,12 @@ config MALTA
     select SERIAL_MM
     select SMBUS_EEPROM
 
+config RTL930X
+    bool
+    default y
+    depends on MIPS && TARGET_BIG_ENDIAN
+    select SERIAL
+
 config JAZZ
     bool
     default y
